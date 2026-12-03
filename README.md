@@ -28,10 +28,10 @@ Essential Course Outcomes: On completion of this course, students will get the a
                                                 EXPERIMENT NO.01
                                                  Basic Programs
    
-a. Write a C program to print first n natural numbers. (A.E)
-b. Write a C program to generate all prime numbers between 1 and n.
-c. Write a C program to check whether the given number is Armstrong or not.
-d.  Write a C program to calculate all arithmetic operations using switchcase
+1.a. Write a C program to print first n natural numbers. (A.E)
+2.b. Write a C program to generate all prime numbers between 1 and n.
+3.c. Write a C program to check whether the given number is Armstrong or not.
+4.d.  Write a C program to calculate all arithmetic operations using switchcase
 
                                                 EXPERIMENT NO.02
                       MAX and MIN of set of given numbers & finding roots of quadratic equation
